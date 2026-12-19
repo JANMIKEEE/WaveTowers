@@ -389,6 +389,15 @@ h3{font-size:1.2rem}h4{font-size:1.05rem}h5{font-size:.95rem}
 .menu-panel nav a:hover,.menu-panel nav a[aria-current="page"]{color:var(--sea)}
 .menu-panel .btn{margin-top:auto;width:100%}
 @media (prefers-reduced-motion:reduce){.menu-panel,.menu-overlay{transition:none}}
+.inq-btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn-ghost-light{background-color:transparent;color:var(--white);border:2px solid rgba(255,255,255,.7)}
+.btn-ghost-light:hover{background-color:rgba(255,255,255,.12)}
+.tbl-wrap{overflow-x:auto;margin-top:22px;border:1px solid var(--line);border-radius:var(--radius)}
+table.units{width:100%;border-collapse:collapse;font-size:.95rem;background:#fff}
+table.units th,table.units td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--line)}
+table.units tr:last-child td{border-bottom:0}
+table.units th{background:var(--sand);color:var(--navy);font-weight:700}
+table.units td.num{font-weight:700;color:var(--navy);white-space:nowrap}
 </style>
 </head>
 <body>
@@ -398,7 +407,7 @@ h3{font-size:1.2rem}h4{font-size:1.05rem}h5{font-size:.95rem}
     <a class="brand" href="#top">The Wave Towers<small>Cebu IT Park · Cebu Landmasters</small></a>
     <nav class="links" aria-label="Main">
       <a href="#units">Units &amp; Prices</a>
-      <a href="#payment">Payment Terms</a>
+      <a href="#reserve">How to Reserve</a>
       <a href="#amenities">Amenities</a>
       <a href="#plans">Floor Plans</a>
       <a href="#location">Location</a>
@@ -475,7 +484,59 @@ h3{font-size:1.2rem}h4{font-size:1.05rem}h5{font-size:.95rem}
   </div>
 </section>
 
-<section id="units" class="alt">
+<section id="amenities" class="alt">
+  <div class="wrap">
+    <span class="eyebrow">Features &amp; amenities</span>
+    <h2>Japanese-inspired amenities at The Wave</h2>
+    <div class="two" style="margin-top:26px">
+      <div>
+        <h3>6th floor amenity deck</h3>
+        <ul class="ticks">
+          <li>25 m lap pool (385 sqm)</li>
+          <li>Lounge pool and kids' pool</li>
+          <li>Spa pavilion</li>
+          <li>Indoor sauna</li>
+          <li>Theater room</li>
+          <li>Lounge hall</li>
+          <li>Function room (105 sqm)</li>
+          <li>Kids' indoor and outdoor area</li>
+          <li>Japanese garden chapel</li>
+          <li>Prayer pavilion</li>
+        </ul>
+      </div>
+      <div>
+        <h3>37th floor and building</h3>
+        <ul class="ticks">
+          <li>Library lounge</li>
+          <li>Fitness gym</li>
+          <li>Retail podium and commercial strip</li>
+          <li>Drop-off with bollards</li>
+          <li>100% backup power</li>
+          <li>4 residential elevators</li>
+          <li>1.5 – 1.8 m wide hallways</li>
+          <li>381 parking slots</li>
+        </ul>
+      </div>
+    </div>
+    <div class="gallery">
+      <figure><img src="https://framerusercontent.com/images/whi7QxeBOvOaFfhCO5QZeqodv4.jpeg?scale-down-to=512" alt="Swimming pool at The Wave Towers amenity deck" width="512" height="288" loading="lazy"><figcaption>Swimming pool</figcaption></figure>
+      <figure><img src="https://framerusercontent.com/images/crgVhMCMGubbYYhZtTbUeFtCpk.jpeg?scale-down-to=512" alt="Japanese garden with cherry blossom trees" width="512" height="288" loading="lazy"><figcaption>Japanese garden</figcaption></figure>
+      <figure><img src="https://framerusercontent.com/images/2YoJnRDNT2OkJRowAX0dU3khBE.png?scale-down-to=512" alt="Residential lobby of The Wave Towers" width="512" height="288" loading="lazy"><figcaption>Lobby</figcaption></figure>
+      <figure><img src="https://framerusercontent.com/images/KpKaKnihk0daEgOjDutf9YdVgJA.png?scale-down-to=512" alt="Fitness gym" width="512" height="288" loading="lazy"><figcaption>Fitness gym</figcaption></figure>
+      <figure><img src="https://framerusercontent.com/images/ySl3feZLvdkovHq30CWfQqFo2cc.png?scale-down-to=512" alt="Theater room" width="512" height="288" loading="lazy"><figcaption>Theater room</figcaption></figure>
+      <figure><img src="https://framerusercontent.com/images/000LZ3P0VSEwnlOhzjBf6jRM.png?scale-down-to=512" alt="Function room" width="512" height="288" loading="lazy"><figcaption>Function room</figcaption></figure>
+      <figure><img src="https://framerusercontent.com/images/AmcmOkS1GZNmvixWHgjBzL5Jcw.png?scale-down-to=512" alt="Lounge hall" width="512" height="288" loading="lazy"><figcaption>Lounge hall</figcaption></figure>
+      <figure><img src="https://framerusercontent.com/images/ANw2VyaAgW4qfUDziPSyDrR5w.png?scale-down-to=512" alt="Kids' room" width="512" height="288" loading="lazy"><figcaption>Kids' room</figcaption></figure>
+      <figure><img src="https://framerusercontent.com/images/dXFvxUUmzvvSuiXyWqjjfrE4a1g.png?scale-down-to=512" alt="Wellness pavilion with city views" width="512" height="288" loading="lazy"><figcaption>Wellness pavilion</figcaption></figure>
+      <figure><img src="https://framerusercontent.com/images/HyxLEoyN9eIuy85nGI2asw5Ac.jpeg?scale-down-to=512" alt="Aerial view of the 6th floor amenity deck" width="512" height="288" loading="lazy"><figcaption>Amenity deck</figcaption></figure>
+      <figure><img src="https://framerusercontent.com/images/JsWXvZX1V7HvVCFhLsCPAgeHo.jpeg?scale-down-to=512" alt="Commercial strip at the retail podium" width="512" height="288" loading="lazy"><figcaption>Commercial strip</figcaption></figure>
+      <figure><img src="https://framerusercontent.com/images/tCZ1wAKMPnXnNuIi3QVEE92dSFM.jpeg?scale-down-to=512" alt="Drop-off area with bollards" width="512" height="288" loading="lazy"><figcaption>Drop-off</figcaption></figure>
+    </div>
+    <p class="note">Architect's perspectives. The developer reserves the right to change any detail without prior notice.</p>
+  </div>
+</section>
+
+<section id="units">
   <div class="wrap">
     <span class="eyebrow">Units &amp; prices</span>
     <h2>Condo units for sale in Cebu IT Park</h2>
@@ -535,10 +596,11 @@ h3{font-size:1.2rem}h4{font-size:1.05rem}h5{font-size:.95rem}
       </div>
     </div>
     <p class="note">Based on the Nagomi Tower (Tower 1) price list released October 10, 2026. Prices and availability are subject to change without prior notice. Units are combinable, subject to the developer's design and schedule. <a href="/price-list/">See the full 2026 price list and sample computations</a>.</p>
+    <div class="cta-row" style="margin-top:22px;justify-content:center"><a class="btn btn-navy" href="https://propertypaletteph.com/allproperties" target="_blank" rel="noopener">View all properties</a></div>
   </div>
 </section>
 
-<section id="payment">
+<section id="payment" class="alt">
   <div class="wrap">
     <span class="eyebrow">Payment terms</span>
     <h2>Flexible ways to pay for your IT Park condo</h2>
@@ -578,70 +640,10 @@ h3{font-size:1.2rem}h4{font-size:1.05rem}h5{font-size:.95rem}
   </div>
 </section>
 
-<section id="amenities" class="alt">
-  <div class="wrap">
-    <span class="eyebrow">Features &amp; amenities</span>
-    <h2>Japanese-inspired amenities at The Wave</h2>
-    <div class="two" style="margin-top:26px">
-      <div>
-        <h3>6th floor amenity deck</h3>
-        <ul class="ticks">
-          <li>25 m lap pool (385 sqm)</li>
-          <li>Lounge pool and kids' pool</li>
-          <li>Spa pavilion</li>
-          <li>Indoor sauna</li>
-          <li>Theater room</li>
-          <li>Lounge hall</li>
-          <li>Function room (105 sqm)</li>
-          <li>Kids' indoor and outdoor area</li>
-          <li>Japanese garden chapel</li>
-          <li>Prayer pavilion</li>
-        </ul>
-      </div>
-      <div>
-        <h3>37th floor and building</h3>
-        <ul class="ticks">
-          <li>Library lounge</li>
-          <li>Fitness gym</li>
-          <li>Retail podium and commercial strip</li>
-          <li>Drop-off with bollards</li>
-          <li>100% backup power</li>
-          <li>4 residential elevators</li>
-          <li>1.5 – 1.8 m wide hallways</li>
-          <li>381 parking slots</li>
-        </ul>
-      </div>
-    </div>
-    <div class="gallery">
-      <figure><img src="https://framerusercontent.com/images/whi7QxeBOvOaFfhCO5QZeqodv4.jpeg?scale-down-to=512" alt="Swimming pool at The Wave Towers amenity deck" width="512" height="288" loading="lazy"><figcaption>Swimming pool</figcaption></figure>
-      <figure><img src="https://framerusercontent.com/images/crgVhMCMGubbYYhZtTbUeFtCpk.jpeg?scale-down-to=512" alt="Japanese garden with cherry blossom trees" width="512" height="288" loading="lazy"><figcaption>Japanese garden</figcaption></figure>
-      <figure><img src="https://framerusercontent.com/images/2YoJnRDNT2OkJRowAX0dU3khBE.png?scale-down-to=512" alt="Residential lobby of The Wave Towers" width="512" height="288" loading="lazy"><figcaption>Lobby</figcaption></figure>
-      <figure><img src="https://framerusercontent.com/images/KpKaKnihk0daEgOjDutf9YdVgJA.png?scale-down-to=512" alt="Fitness gym" width="512" height="288" loading="lazy"><figcaption>Fitness gym</figcaption></figure>
-      <figure><img src="https://framerusercontent.com/images/ySl3feZLvdkovHq30CWfQqFo2cc.png?scale-down-to=512" alt="Theater room" width="512" height="288" loading="lazy"><figcaption>Theater room</figcaption></figure>
-      <figure><img src="https://framerusercontent.com/images/000LZ3P0VSEwnlOhzjBf6jRM.png?scale-down-to=512" alt="Function room" width="512" height="288" loading="lazy"><figcaption>Function room</figcaption></figure>
-      <figure><img src="https://framerusercontent.com/images/AmcmOkS1GZNmvixWHgjBzL5Jcw.png?scale-down-to=512" alt="Lounge hall" width="512" height="288" loading="lazy"><figcaption>Lounge hall</figcaption></figure>
-      <figure><img src="https://framerusercontent.com/images/ANw2VyaAgW4qfUDziPSyDrR5w.png?scale-down-to=512" alt="Kids' room" width="512" height="288" loading="lazy"><figcaption>Kids' room</figcaption></figure>
-      <figure><img src="https://framerusercontent.com/images/dXFvxUUmzvvSuiXyWqjjfrE4a1g.png?scale-down-to=512" alt="Wellness pavilion with city views" width="512" height="288" loading="lazy"><figcaption>Wellness pavilion</figcaption></figure>
-      <figure><img src="https://framerusercontent.com/images/HyxLEoyN9eIuy85nGI2asw5Ac.jpeg?scale-down-to=512" alt="Aerial view of the 6th floor amenity deck" width="512" height="288" loading="lazy"><figcaption>Amenity deck</figcaption></figure>
-      <figure><img src="https://framerusercontent.com/images/JsWXvZX1V7HvVCFhLsCPAgeHo.jpeg?scale-down-to=512" alt="Commercial strip at the retail podium" width="512" height="288" loading="lazy"><figcaption>Commercial strip</figcaption></figure>
-      <figure><img src="https://framerusercontent.com/images/tCZ1wAKMPnXnNuIi3QVEE92dSFM.jpeg?scale-down-to=512" alt="Drop-off area with bollards" width="512" height="288" loading="lazy"><figcaption>Drop-off</figcaption></figure>
-    </div>
-    <p class="note">Architect's perspectives. The developer reserves the right to change any detail without prior notice.</p>
-  </div>
-</section>
-
 <section id="plans">
   <div class="wrap">
     <span class="eyebrow">Floor plans</span>
-    <h2>Typical unit plans</h2>
-    <div class="plans">
-      <figure><img src="https://framerusercontent.com/images/ipzVbhvhlsNmBIeMx3C8o6XO0Y.png?scale-down-to=1024" alt="Studio unit floor plan, The Wave Towers" width="1024" height="727" loading="lazy"><figcaption>Studio (Type A)</figcaption></figure>
-      <figure><img src="https://framerusercontent.com/images/nvJooqyIHgkfKytwwAtoyah58.png?scale-down-to=1024" alt="1-bedroom junior unit floor plan" width="1024" height="694" loading="lazy"><figcaption>1-Bedroom Junior (Type A)</figcaption></figure>
-      <figure><img src="https://framerusercontent.com/images/3HvTQLhPtZoICImdVeGKyCL1dQ.png?scale-down-to=1024" alt="2-bedroom junior unit floor plan" width="1024" height="727" loading="lazy"><figcaption>2-Bedroom Junior (Type A)</figcaption></figure>
-      <figure><img src="https://framerusercontent.com/images/6k1qc1x8Gw2FY1wHIHYYxRbjUU.png?scale-down-to=1024" alt="3-bedroom unit floor plan" width="1024" height="727" loading="lazy"><figcaption>3-Bedroom (Type A.1)</figcaption></figure>
-    </div>
-
-    <h2 class="sub-h">General floor layouts</h2>
+    <h2>General floor layouts</h2>
     <div class="plans">
       <figure><img src="https://framerusercontent.com/images/9OvQY70jmvkB7kN6X6GvFbmjPWk.png?scale-down-to=1024" alt="Ground floor general layout" width="1024" height="727" loading="lazy"><figcaption>Ground floor</figcaption></figure>
       <figure><img src="https://framerusercontent.com/images/UmeRYJgNQ5TTNt5KTfah5ySQ.png?scale-down-to=1024" alt="2nd floor general layout" width="1024" height="727" loading="lazy"><figcaption>2nd floor</figcaption></figure>
@@ -734,14 +736,22 @@ h3{font-size:1.2rem}h4{font-size:1.05rem}h5{font-size:.95rem}
       <a class="btn btn-navy" href="https://drive.google.com/uc?export=download&amp;id=1KQ4qjJosxL-GQbrh2aqFW8sTGNrwNsB6" target="_blank" rel="noopener">Download the Buyer's Information Sheet</a>
     </div>
     <div>
-      <h3>Good to know</h3>
+      <h3>Reservation fees</h3>
+      <div class="tbl-wrap" style="margin-top:10px"><table class="units">
+        <thead><tr><th scope="col">Unit</th><th scope="col">Reservation fee</th></tr></thead>
+        <tbody>
+          <tr><td>Studio</td><td class="num">₱50,000</td></tr>
+          <tr><td>1-Bedroom</td><td class="num">₱80,000</td></tr>
+          <tr><td>2-Bedroom with parking</td><td class="num">₱130,000</td></tr>
+          <tr><td>3-Bedroom with 2 parking slots</td><td class="num">₱210,000</td></tr>
+        </tbody>
+      </table></div>
+      <h3 style="margin-top:22px">Upon reservation</h3>
       <ul class="ticks" style="grid-template-columns:1fr">
-        <li>Prices are VAT-inclusive where applicable</li>
-        <li>Reservation fee: ₱50K studio, ₱80K 1BR, ₱130K 2BR, ₱210K 3BR (non-refundable and non-transferable)</li>
-        <li>Move-in fees, utility connections and association dues are separate</li>
-        <li>Loan-related charges (fire insurance, MRI) are separate</li>
-        <li>You can move in once the total contract price and charges are fully paid</li>
-        <li>Pag-IBIG computation available on request</li>
+        <li>Buyer's Information Sheet, completed and signed</li>
+        <li>1 valid government ID with 3 specimen signatures</li>
+        <li>Proof of TIN and proof of income</li>
+        <li>SPA, if the buyer isn't present</li>
       </ul>
     </div>
   </div>
@@ -752,7 +762,7 @@ h3{font-size:1.2rem}h4{font-size:1.05rem}h5{font-size:.95rem}
     <div>
       <span class="eyebrow" style="color:var(--gold)">Contact us</span>
       <h2>Ready to see The Wave Towers?</h2>
-      <p class="lead">Tell us what you're looking for and we'll send available units, a computation and showroom tour schedules. Your message opens in WhatsApp, ready to send.</p>
+      <p class="lead">Tell us what you're looking for and we'll send available units, a computation and showroom tour schedules. Send your message through WhatsApp or email, whichever you prefer.</p>
       <form class="inq" id="inq">
         <label>Name<input name="name" autocomplete="name" required></label>
         <label>Mobile number<input name="phone" type="tel" autocomplete="tel" inputmode="tel"></label>
@@ -765,13 +775,14 @@ h3{font-size:1.2rem}h4{font-size:1.05rem}h5{font-size:.95rem}
             <option>Not sure yet</option>
           </select>
         </label>
-        <label class="full">Message<textarea name="msg" placeholder="E.g. I'd like to visit the showroom this Saturday, or please send a computation for a studio."></textarea></label>
-        <div class="full"><button class="btn btn-gold" type="submit">Send via WhatsApp</button></div>
+        <label class="full">Message<textarea name="msg" placeholder="I want to schedule an online presentation"></textarea></label>
+        <div class="full inq-btns"><button class="btn btn-gold" type="submit">Send via WhatsApp</button><button class="btn btn-ghost-light" type="button" id="inq-email">Send via Email</button></div>
       </form>
     </div>
     <div class="channels">
       <a href="https://wa.me/639388694235?text=Hi%2C%20I%27d%20like%20to%20schedule%20a%20showroom%20tour%20of%20The%20Wave%20Towers." target="_blank" rel="noopener"><div><b>WhatsApp</b><span>+63 938 869 4235</span></div></a>
-      <a href="https://m.me/propertypaletteph?text=I%20want%20to%20schedule%20a%20The%20Wave%20Towers%20online%20presentation" target="_blank" rel="noopener"><div><b>Facebook Messenger</b><span>Chat with The Wave Towers Agent</span></div></a>
+      <a href="https://m.me/TheWaveTowersCebubyCLI?text=I%20want%20to%20schedule%20a%20The%20Wave%20Towers%20online%20presentation" target="_blank" rel="noopener"><div><b>Facebook Messenger</b><span>Chat with The Wave Towers Agent</span></div></a>
+      <a href="https://www.facebook.com/TheWaveTowersCebubyCLI" target="_blank" rel="noopener"><div><b>Facebook page</b><span>The Wave Towers</span></div></a>
       <a href="tel:+639388694235"><div><b>Call or text</b><span>+63 938 869 4235</span></div></a>
       <a href="mailto:info@propertypaletteph.com?subject=The%20Wave%20Towers%20inquiry"><div><b>Email</b><span>info@wavetowers.com</span></div></a>
     </div>
@@ -851,6 +862,16 @@ h3{font-size:1.2rem}h4{font-size:1.05rem}h5{font-size:.95rem}
 
 <a class="btn btn-gold float" href="https://wa.me/639388694235?text=Hi%2C%20I%27d%20like%20to%20know%20more%20about%20The%20Wave%20Towers." target="_blank" rel="noopener">Message us</a>
 
+<script>
+document.getElementById('inq-email').addEventListener('click', function () {
+  var f = document.getElementById('inq');
+  if (!f.name.value.trim()) { f.name.reportValidity(); return; }
+  var body = 'Hi, I\'m ' + f.name.value.trim() + '. I\'m interested in a ' + f.unit.value + ' at The Wave Towers.';
+  if (f.phone.value.trim()) body += '\nMy number is ' + f.phone.value.trim() + '.';
+  if (f.msg.value.trim()) body += '\n\n' + f.msg.value.trim();
+  window.location.href = 'mailto:info@propertypaletteph.com?subject=' + encodeURIComponent('The Wave Towers inquiry') + '&body=' + encodeURIComponent(body);
+});
+</script>
 <script>
 document.getElementById('inq').addEventListener('submit', function (e) {
   e.preventDefault();
