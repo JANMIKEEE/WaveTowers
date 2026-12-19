@@ -311,10 +311,11 @@ h3{font-size:1.2rem}h4{font-size:1.05rem}h5{font-size:.95rem}
     <div>
       <span class="eyebrow" style="color:var(--gold)">Contact us</span>
       <h2>Ready to see The Wave Towers?</h2>
-      <p class="lead">Tell us what you're looking for and we'll send available units, a computation and showroom tour schedules. Send your message through WhatsApp or email, whichever you prefer.</p>
+      <p class="lead">Tell us what you're looking for and we'll send available units, a computation and showroom tour schedules. Send your message through WhatsApp, or by email straight to our inbox.</p>
       <form class="inq" id="inq">
         <label>Name<input name="name" autocomplete="name" required></label>
         <label>Mobile number<input name="phone" type="tel" autocomplete="tel" inputmode="tel"></label>
+        <label class="full">Email address<input name="email" type="email" autocomplete="email" placeholder="Needed for Send via Email"></label>
         <label class="full">Interested in
           <select name="unit">
             <option>Studio</option>
@@ -326,6 +327,7 @@ h3{font-size:1.2rem}h4{font-size:1.05rem}h5{font-size:.95rem}
         </label>
         <label class="full">Message<textarea name="msg" placeholder="I want to schedule an online presentation"></textarea></label>
         <div class="full inq-btns"><button class="btn btn-gold" type="submit">Send via WhatsApp</button><button class="btn btn-ghost-light" type="button" id="inq-email">Send via Email</button></div>
+        <p class="full" id="inq-status" role="status" aria-live="polite" style="margin:0;font-size:.95rem"></p>
       </form>
     </div>
     <div class="channels">
@@ -368,12 +370,24 @@ h3{font-size:1.2rem}h4{font-size:1.05rem}h5{font-size:.95rem}
 <a class="btn btn-gold float" href="https://wa.me/639388694235?text=Hi%2C%20I%27m%20interested%20in%20a%20Studio%20unit%20at%20The%20Wave%20Towers.%20Please%20send%20available%20units%20and%20a%20computation." target="_blank" rel="noopener">Message us</a>
 <script>
 document.getElementById('inq-email').addEventListener('click', function () {
-  var f = document.getElementById('inq');
+  var f = document.getElementById('inq'), btn = this, st = document.getElementById('inq-status');
   if (!f.name.value.trim()) { f.name.reportValidity(); return; }
-  var body = 'Hi, I\'m ' + f.name.value.trim() + '. I\'m interested in a ' + f.unit.value + ' at The Wave Towers.';
-  if (f.phone.value.trim()) body += '\nMy number is ' + f.phone.value.trim() + '.';
-  if (f.msg.value.trim()) body += '\n\n' + f.msg.value.trim();
-  window.location.href = 'mailto:info@propertypaletteph.com?subject=' + encodeURIComponent('The Wave Towers inquiry') + '&body=' + encodeURIComponent(body);
+  if (!f.email.value.trim() || !f.email.checkValidity()) { f.email.required = true; f.email.reportValidity(); f.email.required = false; return; }
+  btn.disabled = true; st.textContent = 'Sending...';
+  fetch('https://formsubmit.co/ajax/info@propertypaletteph.com', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
+    body: JSON.stringify({
+      _subject: 'The Wave Towers Inquiry', _template: 'table', _captcha: 'false', _replyto: f.email.value.trim(),
+      Name: f.name.value.trim(), Email: f.email.value.trim(), Mobile: f.phone.value.trim(),
+      'Interested in': f.unit.value, Message: f.msg.value.trim() || '(no message)', Page: location.href
+    })
+  }).then(function (r) { return r.json(); }).then(function (d) {
+    if (d.success === 'true' || d.success === true) { st.textContent = 'Thank you! Your inquiry was sent. We will get back to you soon.'; f.reset(); }
+    else { throw new Error(d.message || 'failed'); }
+  }).catch(function () {
+    st.textContent = 'Sorry, that did not go through. Please try WhatsApp or email info@propertypaletteph.com.';
+  }).then(function () { btn.disabled = false; });
 });
 </script>
 <script>
