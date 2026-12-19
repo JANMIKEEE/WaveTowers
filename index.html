@@ -194,8 +194,8 @@ section{padding:72px 0}
 .eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--sea);margin-bottom:.6em}
 .lead{font-size:1.08rem;color:var(--muted);max-width:720px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:48px;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:1rem;font-family:inherit}
-.btn-gold{background:var(--gold);color:var(--navy)}
-.btn-gold:hover{background:#eab24f}
+.btn-gold{background:#ffdf5a;color:var(--navy)}
+.btn-gold:hover{background:#f5d23c}
 .btn-ghost{border-color:currentColor;color:var(--white);background:transparent}
 .btn-navy{background:var(--navy);color:var(--white)}
 .btn-navy:hover{background:var(--navy-2)}
@@ -230,9 +230,9 @@ nav.links a:hover{color:var(--sea)}
 /* highlights */
 .highlights{background:var(--navy);color:var(--white);padding:28px 0}
 .highlights .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.highlights b{display:block;font-size:1.35rem;color:var(--gold)}
+.highlights b{display:block;font-size:1.35rem;line-height:1.25;margin-bottom:6px;color:var(--gold)}
 .highlights span{font-size:.92rem;opacity:.9}
-@media (max-width:760px){.highlights .grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:760px){.highlights .grid{grid-template-columns:repeat(2,1fr)}.highlights b{font-size:1.1rem}}
 
 /* cards */
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:32px}
@@ -356,8 +356,8 @@ h3{font-size:1.2rem}h4{font-size:1.05rem}h5{font-size:.95rem}
 
 /* ---- buttons: solid colours only ---- */
 .btn{background-image:none!important;box-shadow:none;transition:background-color .2s ease,color .2s ease,border-color .2s ease}
-.btn-gold{background-color:var(--gold);color:var(--navy);border-color:var(--gold)}
-.btn-gold:hover{background-color:#c98f2c;border-color:#c98f2c}
+.btn-gold{background-color:#ffdf5a;color:var(--navy);border-color:#ffdf5a}
+.btn-gold:hover{background-color:#f5d23c;border-color:#f5d23c}
 .btn-navy{background-color:var(--navy);color:var(--white);border-color:var(--navy)}
 .btn-navy:hover{background-color:var(--navy-2);border-color:var(--navy-2)}
 .btn-ghost{background-color:var(--white);color:var(--navy);border-color:var(--white)}
@@ -436,7 +436,7 @@ h3{font-size:1.2rem}h4{font-size:1.05rem}h5{font-size:.95rem}
     <source src="https://framerusercontent.com/assets/9Nk6zw7l6MC0ETRHF8OS8WbrEk.mp4" type="video/mp4">
   </video>
   <div class="wrap">
-    <span class="tag">Nagomi Tower now selling</span>
+    <span class="tag">Few Units Left</span>
     <h1>The Wave Towers, Cebu IT Park</h1>
     <p class="sub">Japanese-inspired pre-selling residential condo in Cebu IT Park, Cebu City. A 40-storey residential tower by Cebu Landmasters and Japan's NTT UD Asia, in the middle of Cebu's leading business and lifestyle hub.</p>
     <p class="price">Studios from <strong>₱7.33M</strong> · 1-Bedroom from <strong>₱11.43M</strong></p>
@@ -449,10 +449,10 @@ h3{font-size:1.2rem}h4{font-size:1.05rem}h5{font-size:.95rem}
 
 <div class="highlights">
   <div class="wrap grid">
-    <div><b>40 storeys</b><span>one of the tallest in Cebu IT Park</span></div>
-    <div><b>709 units</b><span>studio to 3-bedroom bi-level</span></div>
-    <div><b>100%</b><span>backup power</span></div>
-    <div><b>2030</b><span>target turnover</span></div>
+    <div><b>Best Developer</b><span>PropertyGuru Awards 2026 (Philippines)</span></div>
+    <div><b>Best High-End Condo Development</b><span>PropertyGuru Awards 2026 (Metro Cebu)</span></div>
+    <div><b>Japanese Touch</b><span>In partnership with NTT UD Asia Pte. Ltd. (top Japanese luxury developer)</span></div>
+    <div><b>40 Storeys</b><span>One of the highest buildings in Cebu IT Park</span></div>
   </div>
 </div>
 
@@ -465,7 +465,7 @@ h3{font-size:1.2rem}h4{font-size:1.05rem}h5{font-size:.95rem}
       <p>Expect Japanese-inspired amenities, eco-conscious design and smart features: smart locksets, Toto fixtures, low-E glass windows and wide 1.5 to 1.8 m hallways. You live steps from offices, restaurants and Ayala Malls Central Bloc.</p>
       <div class="cta-row" style="margin-top:22px">
         <a class="btn btn-navy" href="#contact">Talk to an agent</a>
-        <a class="btn btn-line" href="https://propertypaletteph.com" target="_blank" rel="noopener">View other properties</a>
+        <a class="btn btn-line" href="https://propertypaletteph.com/allproperties" target="_blank" rel="noopener">View other properties</a>
       </div>
     </div>
     <figure style="margin:0">
@@ -478,7 +478,7 @@ h3{font-size:1.2rem}h4{font-size:1.05rem}h5{font-size:.95rem}
   <div class="wrap">
     <span class="eyebrow">Units &amp; prices</span>
     <h2>Condo units for sale in Cebu IT Park</h2>
-    <p class="lead">Starting total contract prices for Nagomi Tower, VAT included where applicable. Units go fast, so message us for what's still available.</p>
+    <p class="lead">Starting total contract prices for Nagomi Tower, VAT and Transfer Charges included where applicable. Units go fast, so message us for what's still available.</p>
     <div class="cards cards-4">
       <div class="card">
         <span class="type">Studio</span>
@@ -710,11 +710,12 @@ h3{font-size:1.2rem}h4{font-size:1.05rem}h5{font-size:.95rem}
       <div><b>NTT UD Asia</b><span>Urban development arm of Japan's NTT Group</span></div>
       <div><b>DHSUD LTS No. 0002199</b><span>License to Sell</span></div>
     </div>
-    <h3 class="sub-h">In the news</h3>
+    <h3 class="sub-h">Articles for The Wave Towers</h3>
     <ul class="ticks" style="grid-template-columns:1fr">
-      <li><a href="https://business.inquirer.net/536929/cli-and-ntt-ud-asia-launch-php-9-2-b-the-wave-towers-marking-first-international-joint-venture" target="_blank" rel="noopener">Inquirer: CLI and NTT UD Asia launch ₱9.2B The Wave Towers</a></li>
-      <li><a href="https://www.bworldonline.com/?p=685706" target="_blank" rel="noopener">BusinessWorld: CLI, Japan's NTT start ₱9.2-B residential towers in Cebu</a></li>
-      <li><a href="https://mb.com.ph/2025/07/16/clis-first-international-venture-brings-japanese-inspired-luxury-to-cebu" target="_blank" rel="noopener">Manila Bulletin: CLI's first international venture brings Japanese-inspired luxury to Cebu</a></li>
+      <li><a href="https://propertypaletteph.com/blog/the-wave-towers-a-luxury-japanese-inspired-residential-address-that-could-be-it-park-s-last-residential-tower" target="_blank" rel="noopener">The Wave Towers: A Luxury Japanese-Inspired Residential Address That Could Be IT Park's Last Residential Tower</a></li>
+      <li><a href="https://propertypaletteph.com/blog/cebu-it-park-how-a-former-industrial-site-became-one-of-the-philippines-leading-bpo-and-technology-hubs" target="_blank" rel="noopener">Cebu IT Park: How a Former Industrial Site Became One of the Philippines' Leading BPO and Technology Hubs</a></li>
+      <li><a href="https://propertypaletteph.com/blog/how-ofws-can-buy-property-in-the-philippines" target="_blank" rel="noopener">How OFWs Can Buy Property in the Philippines?</a></li>
+      <li><a href="https://propertypaletteph.com/blog/why-cebu-it-park-continues-to-outperform-other-cebu-areas-in-demand" target="_blank" rel="noopener">Why Cebu IT Park Continues to Outperform Other Cebu Areas in Demand?</a></li>
     </ul>
   </div>
 </section>
@@ -726,7 +727,7 @@ h3{font-size:1.2rem}h4{font-size:1.05rem}h5{font-size:.95rem}
       <h2>Reserve your unit in three steps</h2>
       <ol class="steps">
         <li><strong>Pick your unit.</strong> Message us for the latest available units and a computation for the one you like.</li>
-        <li><strong>Submit your requirements</strong> with the reservation fee (₱50K studio, ₱80K 1BR, ₱130K 2BR, ₱210K 3BR). The fee is non-refundable and non-transferable.</li>
+        <li><strong>Submit Your Requirements</strong><br>Prepare and submit the necessary documents, such as Proof of Income and a Valid ID, to proceed with your reservation.</li>
         <li><strong>Complete your documents and payments</strong> and sign your Contract to Sell.</li>
       </ol>
       <a class="btn btn-navy" href="https://drive.google.com/uc?export=download&amp;id=1KQ4qjJosxL-GQbrh2aqFW8sTGNrwNsB6" target="_blank" rel="noopener">Download the Buyer's Information Sheet</a>
@@ -735,6 +736,7 @@ h3{font-size:1.2rem}h4{font-size:1.05rem}h5{font-size:.95rem}
       <h3>Good to know</h3>
       <ul class="ticks" style="grid-template-columns:1fr">
         <li>Prices are VAT-inclusive where applicable</li>
+        <li>Reservation fee: ₱50K studio, ₱80K 1BR, ₱130K 2BR, ₱210K 3BR (non-refundable and non-transferable)</li>
         <li>Move-in fees, utility connections and association dues are separate</li>
         <li>Loan-related charges (fire insurance, MRI) are separate</li>
         <li>You can move in once the total contract price and charges are fully paid</li>
@@ -768,9 +770,9 @@ h3{font-size:1.2rem}h4{font-size:1.05rem}h5{font-size:.95rem}
     </div>
     <div class="channels">
       <a href="https://wa.me/639388694235?text=Hi%2C%20I%27d%20like%20to%20schedule%20a%20showroom%20tour%20of%20The%20Wave%20Towers." target="_blank" rel="noopener"><div><b>WhatsApp</b><span>+63 938 869 4235</span></div></a>
-      <a href="https://m.me/propertypaletteph?text=I%20want%20to%20schedule%20a%20Wave%20Towers%20tour" target="_blank" rel="noopener"><div><b>Facebook Messenger</b><span>Chat with Property Palette</span></div></a>
+      <a href="https://m.me/propertypaletteph?text=I%20want%20to%20schedule%20a%20Wave%20Towers%20tour" target="_blank" rel="noopener"><div><b>Facebook Messenger</b><span>Chat with The Wave Towers Agent</span></div></a>
       <a href="tel:+639388694235"><div><b>Call or text</b><span>+63 938 869 4235</span></div></a>
-      <a href="mailto:info@propertypaletteph.com?subject=The%20Wave%20Towers%20inquiry"><div><b>Email</b><span>info@propertypaletteph.com</span></div></a>
+      <a href="mailto:info@propertypaletteph.com?subject=The%20Wave%20Towers%20inquiry"><div><b>Email</b><span>info@wavetowers.com</span></div></a>
     </div>
   </div>
 </section>
@@ -812,6 +814,7 @@ h3{font-size:1.2rem}h4{font-size:1.05rem}h5{font-size:.95rem}
     <details><summary>Who is the developer?</summary><p>CLI NUD Ventures Inc., a joint venture of Cebu Landmasters Inc. and Japan's NTT UD Asia. DHSUD License to Sell No. 0002199.</p></details>
     <details><summary>Can I pay through bank financing?</summary><p>Yes. You can pay 2% down, 10% spread over 58 to 59 months, and the 88% balance through bank financing. A Pag-IBIG computation is available on request.</p></details>
     <details><summary>Is parking included?</summary><p>2-bedroom units come with one parking slot and 3-bedroom units with two. Parking for studios and 1-bedrooms is sold separately.</p></details>
+    <div class="cta-row" style="margin-top:28px"><a class="btn btn-line" href="https://propertypaletteph.com/allproperties" target="_blank" rel="noopener">View other properties</a></div>
   </div>
 </section>
 
@@ -827,7 +830,7 @@ h3{font-size:1.2rem}h4{font-size:1.05rem}h5{font-size:.95rem}
       </div>
       <div>
         <h3>Contact</h3>
-        <p><a href="tel:+639388694235">+63 938 869 4235</a><br><a href="mailto:info@propertypaletteph.com">info@propertypaletteph.com</a></p>
+        <p><a href="tel:+639388694235">+63 938 869 4235</a><br><a href="mailto:info@propertypaletteph.com">info@wavetowers.com</a></p>
       </div>
       <div>
         <h3>Units</h3>
@@ -835,7 +838,7 @@ h3{font-size:1.2rem}h4{font-size:1.05rem}h5{font-size:.95rem}
       </div>
       <div>
         <h3>More</h3>
-        <p><a href="https://facebook.com/propertypaletteph" target="_blank" rel="noopener">Facebook</a><br><a href="https://propertypaletteph.com" target="_blank" rel="noopener">Other properties</a></p>
+        <p><a href="https://facebook.com/propertypaletteph" target="_blank" rel="noopener">The Wave Towers</a><br><a href="https://propertypaletteph.com/allproperties" target="_blank" rel="noopener">Other properties</a></p>
       </div>
     </div>
     <div class="legal">
